@@ -1,0 +1,9 @@
+*.db
+*.h5
+*.jdx
+checkpoints/
+data/
+__pycache__/
+*.pyc
+.env
+config.cfg
